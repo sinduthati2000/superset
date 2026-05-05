@@ -378,7 +378,8 @@ def handle_scope_and_unit(scope: str, delta: str, unit: str, relative_base: str)
         raise ValueError(f"Invalid scope: {scope}")
 
 
-def get_since_until(  # pylint: disable=too-many-arguments,too-many-locals,too-many-branches,too-many-statements  # noqa: C901
+# pylint: disable-next=too-many-arguments,too-many-locals,too-many-branches,too-many-statements
+def get_since_until(  # noqa: C901
     time_range: str | None = None,
     since: str | None = None,
     until: str | None = None,
